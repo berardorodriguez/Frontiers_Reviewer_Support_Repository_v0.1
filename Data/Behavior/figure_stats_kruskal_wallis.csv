@@ -1,0 +1,4 @@
+panel,test,H,p,n_Control,n_Pink_noise,n_Obonuco
+A_spatial_convergence,Kruskal-Wallis,68.527684875511,1.316443730307631e-15,30,30,30
+B_orientation,Kruskal-Wallis,73.19657794676806,1.2751610884610607e-16,30,30,30
+C_locomotion,Kruskal-Wallis,43.825849720345154,3.0432501413903417e-10,30,30,30

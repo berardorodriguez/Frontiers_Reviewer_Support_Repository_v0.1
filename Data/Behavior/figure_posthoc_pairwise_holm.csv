@@ -1,0 +1,10 @@
+comparison,p_raw,p_holm,panel
+Control vs Pink noise,1.046782467550622e-11,3.1403474026518666e-11,A_spatial_convergence
+Control vs Obonuco,6.90919642418622e-10,1.381839284837244e-09,A_spatial_convergence
+Pink noise vs Obonuco,5.473028371659946e-07,5.473028371659946e-07,A_spatial_convergence
+Control vs Pink noise,2.8170320908724838e-09,2.8170320908724838e-09,B_orientation
+Control vs Obonuco,3.1796706056323325e-10,6.359341211264665e-10,B_orientation
+Pink noise vs Obonuco,2.4857202515102947e-12,7.457160754530884e-12,B_orientation
+Control vs Pink noise,1.1236134480316469e-09,3.370840344094941e-09,C_locomotion
+Control vs Obonuco,0.7413858294546305,0.7413858294546305,C_locomotion
+Pink noise vs Obonuco,9.019421988588532e-08,1.8038843977177065e-07,C_locomotion
